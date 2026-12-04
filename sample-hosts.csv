@@ -1,0 +1,5 @@
+ip,forward_hostname,reverse_hostname
+192.168.1.10,web01.company.local,web01.company.local
+192.168.1.11,db01.company.local,db01-old.company.local
+192.168.1.12,mail01.company.local,
+192.168.1.13,app01.company.local,app01.company.local
